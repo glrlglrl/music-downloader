@@ -1,0 +1,28 @@
+# Python & Android build caches / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.venv-build/
+build/
+build-output.log
+.gradle/
+.workbuddy/
+_runtime/
+
+# Duplicate build outputs & temporary verification copies (root EXEs are kept)
+MusicDownloader 历史版本/dist/
+MusicDownloader 高级版/dist/
+MusicDownloader 高级版/aural-clean-launch-*/
+MusicDownloader 高级版/成品启动验证/
+
+# Local runtime state, passcodes, signing keys & personal browser profiles (keep local, do not upload)
+**/数据/
+**/data/state.json
+**/口令.txt
+MusicDownloader 高级版/验证报告.json
+*.jks
+*.keystore
+keystore.properties
+*.tmp
+*.part

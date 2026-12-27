@@ -1,0 +1,2 @@
+-keep class com.tinglan.music.** { *; }
+-keep class com.chaquo.python.** { *; }
